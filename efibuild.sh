@@ -122,7 +122,7 @@ symlink() {
       if [ "$(echo "${i}" | grep "$(basename "$(pwd)")")" != "" ]; then
         continue
       fi
-      cp -r "$i" "$2" || exit 1
+      cp -R "$i" "$2" || exit 1
     done
   elif [ ! -d "$2" ]; then
     ln -s "$1" "$2" || exit 1
